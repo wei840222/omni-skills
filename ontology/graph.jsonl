@@ -963,7 +963,6 @@
 {"op":"create","entity":{"id":"github:wei840222/omni-skills:zillow","type":"Skill","properties":{"name":"zillow","source_path":"skills/zillow/SKILL.md"}}}
 {"op":"relate","from":"github:wei840222/omni-skills:aave","rel":"related","to":"github:wei840222/omni-skills:crypto-tools","properties":{"reason":"Generic crypto data, portfolio monitoring, and exchange tooling outside Aave market analysis."}}
 {"op":"relate","from":"github:wei840222/omni-skills:aave","rel":"related","to":"github:wei840222/omni-skills:uniswap","properties":{"reason":"Token swaps and Uniswap liquidity rather than Aave lending positions."}}
-{"op":"relate","from":"github:wei840222/omni-skills:academy","rel":"related","to":"github:wei840222/omni-skills:booking","properties":{"reason":"Handles availability logic, scheduling tradeoffs, and reservation-style class workflows."}}
 {"op":"relate","from":"github:wei840222/omni-skills:academy","rel":"related","to":"github:wei840222/omni-skills:course","properties":{"reason":"Creates and operates structured programs and learning products the academy delivers."}}
 {"op":"relate","from":"github:wei840222/omni-skills:academy","rel":"related","to":"github:wei840222/omni-skills:crm","properties":{"reason":"Manages leads, contacts, follow-up history, and admissions pipeline discipline."}}
 {"op":"relate","from":"github:wei840222/omni-skills:academy","rel":"related","to":"github:wei840222/omni-skills:school","properties":{"reason":"Extends into family-facing education workflows when the academy serves school-age learners."}}
@@ -1327,7 +1326,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:bash","rel":"composes_with","to":"github:wei840222/omni-skills:docker","properties":{"reason":"Container entrypoints and image shells that still need Bash quoting and PID 1 hygiene."}}
 {"op":"relate","from":"github:wei840222/omni-skills:bash","rel":"composes_with","to":"github:wei840222/omni-skills:linux","properties":{"reason":"Host permissions, systemd, cron installation, and OS-level failures outside the script text."}}
 {"op":"relate","from":"github:wei840222/omni-skills:bash","rel":"composes_with","to":"github:wei840222/omni-skills:server","properties":{"reason":"Server administration for the machine where scripts run unattended."}}
-{"op":"relate","from":"github:wei840222/omni-skills:basketball","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"Structure trade-offs, assumptions, and decision quality."}}
 {"op":"relate","from":"github:wei840222/omni-skills:basketball","rel":"related","to":"github:wei840222/omni-skills:coach","properties":{"reason":"Sharpen communication, accountability, and behavior change with players or staff."}}
 {"op":"relate","from":"github:wei840222/omni-skills:basketball","rel":"related","to":"github:wei840222/omni-skills:data-analysis","properties":{"reason":"Turn spreadsheets, tracking exports, and dashboards into clearer basketball conclusions."}}
 {"op":"relate","from":"github:wei840222/omni-skills:basketball","rel":"related","to":"github:wei840222/omni-skills:fitness","properties":{"reason":"Handle load, conditioning, and habit work when the conversation shifts beyond tactics."}}
@@ -1369,7 +1367,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:billing","rel":"related","to":"github:wei840222/omni-skills:stripe-api-integration","properties":{"reason":"Stripe API call patterns once billing rules are chosen."}}
 {"op":"relate","from":"github:wei840222/omni-skills:billing","rel":"related","to":"github:wei840222/omni-skills:subscriptions","properties":{"reason":"Subscription product design when the question is offer shape rather than PSP state."}}
 {"op":"relate","from":"github:wei840222/omni-skills:binance","rel":"specializes","to":"github:wei840222/omni-skills:api","properties":{"reason":"Build and debug robust HTTP API request workflows"}}
-{"op":"relate","from":"github:wei840222/omni-skills:binance","rel":"related","to":"github:wei840222/omni-skills:auth","properties":{"reason":"Handle API auth models, signatures, and credential safety"}}
 {"op":"relate","from":"github:wei840222/omni-skills:binance","rel":"related","to":"github:wei840222/omni-skills:bash","properties":{"reason":"Automate shell workflows with safer command composition"}}
 {"op":"relate","from":"github:wei840222/omni-skills:binance","rel":"related","to":"github:wei840222/omni-skills:bitcoin","properties":{"reason":"Add BTC domain context when analyzing crypto execution"}}
 {"op":"relate","from":"github:wei840222/omni-skills:bioinformatics","rel":"related","to":"github:wei840222/omni-skills:data-analysis","properties":{"reason":"Statistical tables, plots, and tabular post-processing of alignment or expression outputs."}}
@@ -1430,7 +1427,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:brave","rel":"composes_with","to":"github:wei840222/omni-skills:macos","properties":{"reason":"Handle macOS app paths, permissions, and automation details around Brave on Apple systems."}}
 {"op":"relate","from":"github:wei840222/omni-skills:brave","rel":"composes_with","to":"github:wei840222/omni-skills:playwright","properties":{"reason":"Automate and verify web flows after the Brave launch surface is stable."}}
 {"op":"relate","from":"github:wei840222/omni-skills:brave","rel":"composes_with","to":"github:wei840222/omni-skills:puppeteer","properties":{"reason":"Drive DevTools and Chromium automation with lower-level script control."}}
-{"op":"relate","from":"github:wei840222/omni-skills:brave","rel":"related","to":"github:wei840222/omni-skills:web","properties":{"reason":"Fetch or inspect web content after the browser environment is behaving correctly."}}
 {"op":"relate","from":"github:wei840222/omni-skills:brazil","rel":"composes_with","to":"github:wei840222/omni-skills:booking","properties":{"reason":"Reservation workflows and confirmation hygiene."}}
 {"op":"relate","from":"github:wei840222/omni-skills:brazil","rel":"composes_with","to":"github:wei840222/omni-skills:car-rental","properties":{"reason":"Self-drive strategy and handoff logistics."}}
 {"op":"relate","from":"github:wei840222/omni-skills:brazil","rel":"related","to":"github:wei840222/omni-skills:food","properties":{"reason":"Deeper restaurant and cuisine recommendations."}}
@@ -2344,7 +2340,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:food","rel":"related","to":"github:wei840222/omni-skills:inventory","properties":{"reason":"Pantry or fridge stock lists when classification is already done."}}
 {"op":"relate","from":"github:wei840222/omni-skills:food","rel":"related","to":"github:wei840222/omni-skills:journal","properties":{"reason":"Free-form food notes outside structured food memory."}}
 {"op":"relate","from":"github:wei840222/omni-skills:food","rel":"composes_with","to":"github:wei840222/omni-skills:meal-planner","properties":{"reason":"Multi-day meal plans once preferences and inventory are known."}}
-{"op":"relate","from":"github:wei840222/omni-skills:football","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"structure tactical reasoning, trade-offs, and decision quality."}}
 {"op":"relate","from":"github:wei840222/omni-skills:football","rel":"related","to":"github:wei840222/omni-skills:coach","properties":{"reason":"sharpen communication, accountability, and behavior change with players or staff."}}
 {"op":"relate","from":"github:wei840222/omni-skills:football","rel":"related","to":"github:wei840222/omni-skills:data-analysis","properties":{"reason":"turn event data, spreadsheets, and dashboards into clearer football conclusions."}}
 {"op":"relate","from":"github:wei840222/omni-skills:football","rel":"related","to":"github:wei840222/omni-skills:fitness","properties":{"reason":"handle physical load, habits, and progression when the conversation shifts beyond football tactics."}}
@@ -2507,7 +2502,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:google-play-store","rel":"specializes","to":"github:wei840222/omni-skills:app-store","properties":{"reason":"Parallel iOS publishing workflows for cross-platform releases."}}
 {"op":"relate","from":"github:wei840222/omni-skills:google-play-store","rel":"related","to":"github:wei840222/omni-skills:mobile","properties":{"reason":"Cross-platform mobile strategy shared by both stores."}}
 {"op":"relate","from":"github:wei840222/omni-skills:google-reviews","rel":"composes_with","to":"github:wei840222/omni-skills:alerts","properties":{"reason":"Escalation, cooldown, and alert-routing patterns once Google review thresholds fire."}}
-{"op":"relate","from":"github:wei840222/omni-skills:google-reviews","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"Broader trend synthesis when the ask is executive analytics beyond Google review monitoring."}}
 {"op":"relate","from":"github:wei840222/omni-skills:google-reviews","rel":"composes_with","to":"github:wei840222/omni-skills:apple-maps","properties":{"reason":"Directions and place confirmation after a Google-reviewed shortlist is chosen."}}
 {"op":"relate","from":"github:wei840222/omni-skills:google-reviews","rel":"composes_with","to":"github:wei840222/omni-skills:competitor-monitoring","properties":{"reason":"Multi-competitor watch programs that go beyond Google review surfaces."}}
 {"op":"relate","from":"github:wei840222/omni-skills:google-reviews","rel":"related","to":"github:wei840222/omni-skills:heartbeat","properties":{"reason":"Cadence design for low-noise recurring refresh loops."}}
@@ -2788,7 +2782,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:inspiration","rel":"composes_with","to":"github:wei840222/omni-skills:image-generation","properties":{"reason":"Run text-to-image or edit workflows once style references are chosen."}}
 {"op":"relate","from":"github:wei840222/omni-skills:inspiration","rel":"composes_with","to":"github:wei840222/omni-skills:ui","properties":{"reason":"Map inspiration screens into reusable component and interaction patterns."}}
 {"op":"relate","from":"github:wei840222/omni-skills:instacart","rel":"related","to":"github:wei840222/omni-skills:api","properties":{"reason":"generic REST patterns"}}
-{"op":"relate","from":"github:wei840222/omni-skills:instacart","rel":"related","to":"github:wei840222/omni-skills:auth","properties":{"reason":"non-Instacart credential hygiene"}}
 {"op":"relate","from":"github:wei840222/omni-skills:instacart","rel":"related","to":"github:wei840222/omni-skills:grocery","properties":{"reason":"shopping planning without Instacart APIs"}}
 {"op":"relate","from":"github:wei840222/omni-skills:instacart","rel":"composes_with","to":"github:wei840222/omni-skills:webhook","properties":{"reason":"Connect callback verification"}}
 {"op":"relate","from":"github:wei840222/omni-skills:instacart","rel":"related","to":"github:wei840222/omni-skills:workflow","properties":{"reason":"general runbook design"}}
@@ -3214,7 +3207,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"composes_with","to":"github:wei840222/omni-skills:docker","properties":{"reason":"Dockerfile, Compose, publish, and container limits when the NAS is mainly a Docker host."}}
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"composes_with","to":"github:wei840222/omni-skills:linux","properties":{"reason":"Host sysctl, filesystems, and distribution tools under DIY/TrueNAS SCALE Linux."}}
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"composes_with","to":"github:wei840222/omni-skills:network","properties":{"reason":"Generic reachability, DNS, and routing when packet path is not NAS-specific."}}
-{"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"related","to":"github:wei840222/omni-skills:security-best-practices","properties":{"reason":"Broader secure-by-default review beyond NAS admin hardening."}}
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"similar_to","to":"github:wei840222/omni-skills:storage","properties":{"reason":"Application database/object/CDN storage design beyond NAS shares."}}
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"composes_with","to":"github:wei840222/omni-skills:synology","properties":{"reason":"DSM-specific packages, Hyper Backup, and Container Manager once the box is Synology-only."}}
 {"op":"relate","from":"github:wei840222/omni-skills:nas","rel":"composes_with","to":"github:wei840222/omni-skills:vpn","properties":{"reason":"VPN client/provider and kill-switch expectations outside NAS-hosted access."}}
@@ -3370,7 +3362,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:onboarding","rel":"composes_with","to":"github:wei840222/omni-skills:retention","properties":{"reason":"Use after activation for cohort retention, churn prevention, and reactivation."}}
 {"op":"relate","from":"github:wei840222/omni-skills:onboarding","rel":"specializes","to":"github:wei840222/omni-skills:ux","properties":{"reason":"Use for broader UX research and interaction design outside first-run flows."}}
 {"op":"relate","from":"github:wei840222/omni-skills:open-router","rel":"related","to":"github:wei840222/omni-skills:api","properties":{"reason":"Designs and validates API requests used with OpenRouter."}}
-{"op":"relate","from":"github:wei840222/omni-skills:open-router","rel":"related","to":"github:wei840222/omni-skills:auth","properties":{"reason":"Handles credential and authentication troubleshooting for OpenRouter clients."}}
 {"op":"relate","from":"github:wei840222/omni-skills:open-router","rel":"related","to":"github:wei840222/omni-skills:models","properties":{"reason":"Helps compare and select models for routing policies."}}
 {"op":"relate","from":"github:wei840222/omni-skills:open-router","rel":"composes_with","to":"github:wei840222/omni-skills:monitoring","properties":{"reason":"Tracks runtime health and incidents for routing operations."}}
 {"op":"relate","from":"github:wei840222/omni-skills:open-source","rel":"related","to":"github:wei840222/omni-skills:devops","properties":{"reason":"Structure delivery, automation, and operational workflows end to end."}}
@@ -3382,7 +3373,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:openclaw-workspace","rel":"composes_with","to":"github:wei840222/omni-skills:proactivity","properties":{"reason":"Tunes initiative, follow-through, and automation boundaries."}}
 {"op":"relate","from":"github:wei840222/omni-skills:openclaw-workspace","rel":"composes_with","to":"github:wei840222/omni-skills:self-improving","properties":{"reason":"Turns recurring corrections into durable operating improvements."}}
 {"op":"relate","from":"github:wei840222/omni-skills:opentable","rel":"related","to":"github:wei840222/omni-skills:analytics","properties":{"reason":"Metric design and experiment readouts for operational decisions."}}
-{"op":"relate","from":"github:wei840222/omni-skills:opentable","rel":"related","to":"github:wei840222/omni-skills:booking","properties":{"reason":"Booking workflows and reservation operations in adjacent channels."}}
 {"op":"relate","from":"github:wei840222/omni-skills:opentable","rel":"related","to":"github:wei840222/omni-skills:crm","properties":{"reason":"Guest segmentation and lifecycle handling beyond single reservations."}}
 {"op":"relate","from":"github:wei840222/omni-skills:opentable","rel":"composes_with","to":"github:wei840222/omni-skills:customer-support","properties":{"reason":"Guest communication quality and service recovery patterns."}}
 {"op":"relate","from":"github:wei840222/omni-skills:opentable","rel":"related","to":"github:wei840222/omni-skills:travel","properties":{"reason":"Broader travel planning context that intersects with dining reservations."}}
@@ -3432,7 +3422,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:parenting","rel":"composes_with","to":"github:wei840222/omni-skills:psychologist","properties":{"reason":"Clinical mental-health framing or crisis support beyond everyday parenting coaching."}}
 {"op":"relate","from":"github:wei840222/omni-skills:parenting","rel":"related","to":"github:wei840222/omni-skills:school","properties":{"reason":"Curriculum, classroom systems, or education ops beyond parent-side school conflicts."}}
 {"op":"relate","from":"github:wei840222/omni-skills:parenting","rel":"related","to":"github:wei840222/omni-skills:sleep","properties":{"reason":"Adult or clinical sleep-disorder protocols rather than child bedtime coaching."}}
-{"op":"relate","from":"github:wei840222/omni-skills:parking","rel":"related","to":"github:wei840222/omni-skills:booking","properties":{"reason":"Compare reservation terms, cancellation rules, and booking friction across providers."}}
 {"op":"relate","from":"github:wei840222/omni-skills:parking","rel":"composes_with","to":"github:wei840222/omni-skills:car-rental","properties":{"reason":"Add pickup, return, and vehicle-access context when parking sits inside a driving trip."}}
 {"op":"relate","from":"github:wei840222/omni-skills:parking","rel":"similar_to","to":"github:wei840222/omni-skills:compare","properties":{"reason":"Turn multiple parking options into a clear side-by-side decision."}}
 {"op":"relate","from":"github:wei840222/omni-skills:parking","rel":"composes_with","to":"github:wei840222/omni-skills:maps","properties":{"reason":"Use map providers, geocoding, and route links to ground parking search in real geography."}}
@@ -3561,7 +3550,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:powerpoint-pptx","rel":"related","to":"github:wei840222/omni-skills:documents","properties":{"reason":"Document workflows that often feed presentation content."}}
 {"op":"relate","from":"github:wei840222/omni-skills:powerpoint-pptx","rel":"composes_with","to":"github:wei840222/omni-skills:office","properties":{"reason":"Cross-app Office routing across documents, spreadsheets, and presentations."}}
 {"op":"relate","from":"github:wei840222/omni-skills:powerpoint-pptx","rel":"related","to":"github:wei840222/omni-skills:powerpoint","properties":{"reason":"Live macOS PowerPoint app control via osascript when a window/presenter state matters."}}
-{"op":"relate","from":"github:wei840222/omni-skills:prediction","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"structure assumptions, causal chains, and trade-offs before forecasting."}}
 {"op":"relate","from":"github:wei840222/omni-skills:prediction","rel":"related","to":"github:wei840222/omni-skills:compare","properties":{"reason":"evaluate scenario branches and option differences after the forecast is framed."}}
 {"op":"relate","from":"github:wei840222/omni-skills:prediction","rel":"related","to":"github:wei840222/omni-skills:decide","properties":{"reason":"turn probabilities and uncertainty into explicit decision choices."}}
 {"op":"relate","from":"github:wei840222/omni-skills:prediction","rel":"related","to":"github:wei840222/omni-skills:statistics","properties":{"reason":"dig deeper into inference, distributions, and sampling logic behind the forecast."}}
@@ -3745,7 +3733,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:render-deploy","rel":"related","to":"github:wei840222/omni-skills:docker","properties":{"reason":"Containerizing web services and background workers for Render deployment."}}
 {"op":"relate","from":"github:wei840222/omni-skills:render-deploy","rel":"related","to":"github:wei840222/omni-skills:nodejs","properties":{"reason":"Node.js service build commands, environment variables, and memory tuning."}}
 {"op":"relate","from":"github:wei840222/omni-skills:report","rel":"similar_to","to":"github:wei840222/omni-skills:alerts","properties":{"reason":"Urgent new-information notifications rather than scheduled metric digests."}}
-{"op":"relate","from":"github:wei840222/omni-skills:report","rel":"related","to":"github:wei840222/omni-skills:analytics","properties":{"reason":"Broader analytics querying when the ask is analysis rather than scheduled delivery."}}
 {"op":"relate","from":"github:wei840222/omni-skills:report","rel":"related","to":"github:wei840222/omni-skills:memory","properties":{"reason":"Durable user context beyond report configs and generated archives."}}
 {"op":"relate","from":"github:wei840222/omni-skills:report","rel":"composes_with","to":"github:wei840222/omni-skills:notify","properties":{"reason":"Delivery channel, batching, and fatigue controls for report alerts."}}
 {"op":"relate","from":"github:wei840222/omni-skills:report","rel":"composes_with","to":"github:wei840222/omni-skills:pdf-generator","properties":{"reason":"One-off or template PDF generation without a recurring report config."}}
@@ -3773,7 +3760,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:retention","rel":"related","to":"github:wei840222/omni-skills:product-manager","properties":{"reason":"PM prioritization and experiment design around retention hypotheses."}}
 {"op":"relate","from":"github:wei840222/omni-skills:retention","rel":"related","to":"github:wei840222/omni-skills:saas","properties":{"reason":"SaaS operating context when retention is part of a broader SaaS health review."}}
 {"op":"relate","from":"github:wei840222/omni-skills:retention","rel":"related","to":"github:wei840222/omni-skills:subscriptions","properties":{"reason":"Plan, renewal, and subscription-lifecycle mechanics adjacent to churn handling."}}
-{"op":"relate","from":"github:wei840222/omni-skills:reverse-engineering","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"structure ambiguous problems and turn raw evidence into decisions"}}
 {"op":"relate","from":"github:wei840222/omni-skills:reverse-engineering","rel":"related","to":"github:wei840222/omni-skills:api","properties":{"reason":"reason about endpoints, payloads, contracts, and integration behavior"}}
 {"op":"relate","from":"github:wei840222/omni-skills:reverse-engineering","rel":"related","to":"github:wei840222/omni-skills:architecture","properties":{"reason":"model system boundaries, components, and data flow once the target is understood"}}
 {"op":"relate","from":"github:wei840222/omni-skills:reverse-engineering","rel":"related","to":"github:wei840222/omni-skills:bash","properties":{"reason":"build small inspection and replay loops for traces, logs, and artifacts"}}
@@ -4360,7 +4346,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:thermostat","rel":"composes_with","to":"github:wei840222/omni-skills:home","properties":{"reason":"Household utility management and residential climate zoning."}}
 {"op":"relate","from":"github:wei840222/omni-skills:thermostat","rel":"composes_with","to":"github:wei840222/omni-skills:smart-home","properties":{"reason":"Smart home platform integration, Matter/Zigbee bridges, and automation."}}
 {"op":"relate","from":"github:wei840222/omni-skills:ticketmaster","rel":"related","to":"github:wei840222/omni-skills:api","properties":{"reason":"Generic REST request shaping and response inspection outside Ticketmaster Discovery."}}
-{"op":"relate","from":"github:wei840222/omni-skills:ticketmaster","rel":"related","to":"github:wei840222/omni-skills:booking","properties":{"reason":"Reservation confirmation and hold hygiene after discovery turns into an action."}}
 {"op":"relate","from":"github:wei840222/omni-skills:ticketmaster","rel":"composes_with","to":"github:wei840222/omni-skills:events","properties":{"reason":"Event-planning schedules and logistics when Ticketmaster is not the data source."}}
 {"op":"relate","from":"github:wei840222/omni-skills:tiktok-ads","rel":"specializes","to":"github:wei840222/omni-skills:ads","properties":{"reason":"Cross-platform paid acquisition principles when TikTok is one channel among Meta/Google/LinkedIn/YouTube."}}
 {"op":"relate","from":"github:wei840222/omni-skills:tiktok-ads","rel":"related","to":"github:wei840222/omni-skills:apple-search-ads","properties":{"reason":"iOS App Store search campaigns and SKAN/AdServices attribution outside TikTok auction ads."}}
@@ -4791,7 +4776,6 @@
 {"op":"relate","from":"github:wei840222/omni-skills:xrp","rel":"related","to":"github:wei840222/omni-skills:blockchain","properties":{"reason":"Cover general ledger/EVM contract fundamentals beyond XRPL-specific operations."}}
 {"op":"relate","from":"github:wei840222/omni-skills:xrp","rel":"composes_with","to":"github:wei840222/omni-skills:crypto-tools","properties":{"reason":"Fetch market data, portfolio monitoring, and exchange tooling once XRPL mechanics are settled."}}
 {"op":"relate","from":"github:wei840222/omni-skills:xrp","rel":"related","to":"github:wei840222/omni-skills:ethereum","properties":{"reason":"Handle Ethereum gas, approvals, and L2 bridges instead of XRPL flows."}}
-{"op":"relate","from":"github:wei840222/omni-skills:yahoo","rel":"related","to":"github:wei840222/omni-skills:analysis","properties":{"reason":"Turn raw market inputs into explicit conclusions and tradeoffs."}}
 {"op":"relate","from":"github:wei840222/omni-skills:yahoo","rel":"related","to":"github:wei840222/omni-skills:economics","properties":{"reason":"Add macro context when rates, inflation, or policy events matter."}}
 {"op":"relate","from":"github:wei840222/omni-skills:yahoo","rel":"related","to":"github:wei840222/omni-skills:news","properties":{"reason":"Expand beyond Yahoo headlines when the story needs cross-source verification."}}
 {"op":"relate","from":"github:wei840222/omni-skills:yahoo","rel":"composes_with","to":"github:wei840222/omni-skills:personal-finance-tracker","properties":{"reason":"Connect market decisions to cashflow and risk capacity."}}
